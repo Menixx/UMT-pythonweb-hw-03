@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Messages</title>
+</head>
+<body>
+    <h1>Chat Messages</h1>
+    <ul>
+    {% for timestamp, msg in messages.items() %}
+        <li>
+            <strong>{{ timestamp }}</strong> -
+            <em>{{ msg.username }}</em>: 
+            {{ msg.message }}
+        </li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
